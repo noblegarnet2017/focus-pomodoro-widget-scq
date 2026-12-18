@@ -1,0 +1,12 @@
+# Runtime state if FOCUS_POMODORO_HOME is pointed at the repository
+.focus-pomodoro/
+sessions.log
+state
+streak
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
